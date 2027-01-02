@@ -5,7 +5,7 @@ const LOOKS={
 spirit:{name:'Spirit',head:1.06,legs:1.04,body:.92,tail:25,coat:.72,eye:'round',ear:'swept',fin:'plume',gill:1},
 salamander:{name:'Salamander',head:1.16,legs:.66,body:1.1,tail:20,coat:.55,eye:'round',ear:'small',fin:'paddle',gill:1.5},
 brindle:{name:'Brindle',head:1,legs:1.02,body:1.06,tail:23,coat:1,eye:'husky',ear:'folded',fin:'fork',gill:.85}};
-let LOOK='spirit';
+let LOOK='salamander';
 const STANCE={ // foot targets below the hip or shoulder: [front x,y, hind x,y], neck lift
 stand:{f:[1,36],h:[-3,36],n:-.95},slide:{f:[25,23],h:[19,26],n:-.6},rise:{f:[22,13],h:[-31,16],n:-.42},fall:{f:[19,27],h:[-17,28],n:-.5},tuck:{f:[9,15],h:[11,14],n:-.05},swim:{f:[-19,12],h:[-34,7],n:-.14},dash:{f:[27,5],h:[-36,4],n:-.14}};
 const NB=9; // joints 0-8 are the spine, the rest are the tail

@@ -31,7 +31,7 @@ Each step ends in something Dan can look at or play, and a decision on whether t
 - **2027-01-02:** The hero is a mini pitsky, white and brown brindle with white-blue eyes, shaped like Ori or an axolotl, with a cooler tail and a unicorn horn.
 - **2027-01-02:** The world is one giant connected map, layered in every direction, with upgradeable movement that uses the scenery, and swimming.
 - **2027-01-02:** Dan rejected the first cartoon pitsky and its stiff animation. The pup must look closer to Ori, and movement must be fluid.
-- **2027-01-02:** Dan still disliked the second pup and found it a little too big, and its tail did not match the body in flips. Body and tail are now one chain, the pup is smaller, and three looks are up for choice.
+- **2027-01-02:** Dan still disliked the second pup and found it a little too big, and its tail did not match the body in flips. Body and tail are now one chain, the pup is smaller, and Dan chose the *Salamander* look from three.
 
 ## Open decisions
 

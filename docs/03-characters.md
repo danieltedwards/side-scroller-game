@@ -10,7 +10,7 @@ A one-of-a-kind pup: a mini pitsky's coat and face on the light, bendy build of 
 
 - **Coat:** white with brown brindle over the back, ears and eye patches. White muzzle, chest and socks. Patches melt into the white with no hard edges, and the whole coat gives off a soft light.
 - **Eyes:** white-blue, like a husky's. They shine in the dark.
-- **Ears:** folded, pit bull style.
+- **Ears:** small and soft, swept back behind the horn.
 - **Gills:** three coral-pink fronds on each side of the head.
 - **Horn:** spiralled pearl, glowing at the tip.
 - **Tail:** brindle at the root, then a long line of white, blue and violet light that is an unbroken continuation of the spine. It wraps around things to swing.
@@ -25,9 +25,9 @@ A one-of-a-kind pup: a mini pitsky's coat and face on the light, bendy build of 
 
 - **Silhouette:** big head, small quick body, long trailing tail of light. The horn shows where Nim is facing and the tail shows where Nim has been, so the eye never loses them.
 - **Movement:** never stiff. Head, spine and tail are one chain: each joint follows the one in front a moment later, so a flip starts at the nose and rolls out to the tail tip. Ears and gills trail the head. Feet stay planted while they carry weight. Legs reach in a gallop, tuck in a flip and sweep back in a swim. One move flows into the next with no stop between.
-- **Must always read as a dog.** Long muzzle, folded ears, proper knees and hocks. An early sketch looked like a cat, which Dan does not want.
+- **Must always read as a dog.** Dog nose and muzzle, soft ears, proper knees and hocks. An early sketch looked like a cat, which Dan does not want.
 - **Size:** small against the scenery, about 30% smaller than the second sketch.
-- **Three looks under review (2027-01-02):** *Spirit* (closest to Ori, leggy, swept ears, plume tail), *Salamander* (long and low, big gills, finned tail) and *Brindle* (most pitsky, folded ears, husky eyes, forked tail). All share one skeleton.
+- **Look:** *Salamander*, chosen by Dan on 2027-01-02. Long, low body on short legs, rounded head, big feathery gills, small soft ears, round pale-blue eyes and a translucent fin along the tail.
 - **Personality:** brave, stubborn, easily delighted. Never speaks. Play-bows, head tilts and zoomies.
 - **Arc:** from holding on to what is left, to letting it go.
 
