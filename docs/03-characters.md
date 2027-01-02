@@ -13,7 +13,7 @@ A one-of-a-kind pup: a mini pitsky's coat and face on the light, bendy build of 
 - **Ears:** folded, pit bull style.
 - **Gills:** three coral-pink fronds on each side of the head.
 - **Horn:** spiralled pearl, glowing at the tip.
-- **Tail:** brindle at the root, then a long veil of blue and violet light. Three loose strands with silk between them trail every turn, flare in a flip and wrap around things to swing.
+- **Tail:** brindle at the root, then a long line of white, blue and violet light that is an unbroken continuation of the spine. It wraps around things to swing.
 
 | Body part | What it does in play |
 | --- | --- |
@@ -24,8 +24,10 @@ A one-of-a-kind pup: a mini pitsky's coat and face on the light, bendy build of 
 | Nose | Sniffs out hidden paths |
 
 - **Silhouette:** big head, small quick body, long trailing tail of light. The horn shows where Nim is facing and the tail shows where Nim has been, so the eye never loses them.
-- **Movement:** never stiff. The spine bends, the head leads and the body follows, and the tail, ears and gills are simulated so they always trail. Legs reach in a gallop, tuck in a flip and sweep back in a swim. One move flows into the next with no stop between.
+- **Movement:** never stiff. Head, spine and tail are one chain: each joint follows the one in front a moment later, so a flip starts at the nose and rolls out to the tail tip. Ears and gills trail the head. Feet stay planted while they carry weight. Legs reach in a gallop, tuck in a flip and sweep back in a swim. One move flows into the next with no stop between.
 - **Must always read as a dog.** Long muzzle, folded ears, proper knees and hocks. An early sketch looked like a cat, which Dan does not want.
+- **Size:** small against the scenery, about 30% smaller than the second sketch.
+- **Three looks under review (2027-01-02):** *Spirit* (closest to Ori, leggy, swept ears, plume tail), *Salamander* (long and low, big gills, finned tail) and *Brindle* (most pitsky, folded ears, husky eyes, forked tail). All share one skeleton.
 - **Personality:** brave, stubborn, easily delighted. Never speaks. Play-bows, head tilts and zoomies.
 - **Arc:** from holding on to what is left, to letting it go.
 
