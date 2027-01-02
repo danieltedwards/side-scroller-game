@@ -6,14 +6,14 @@
 
 ![Nim](../idea-board/nim.png)
 
-A one-of-a-kind pup: a mini pitsky's coat and face on the sleek, big-headed build of an axolotl, with a unicorn horn.
+A one-of-a-kind pup: a mini pitsky's coat and face on the light, bendy build of an axolotl, with a unicorn horn. Drawn like Ori: a simple glowing shape, soft edges and no cartoon outlines.
 
-- **Coat:** white with brown brindle over the back, ears and eye patches. White blaze, chest and socks.
+- **Coat:** white with brown brindle over the back, ears and eye patches. White muzzle, chest and socks. Patches melt into the white with no hard edges, and the whole coat gives off a soft light.
 - **Eyes:** white-blue, like a husky's. They shine in the dark.
 - **Ears:** folded, pit bull style.
 - **Gills:** three coral-pink fronds on each side of the head.
 - **Horn:** spiralled pearl, glowing at the tip.
-- **Tail:** brindle at the root, then a glowing blue and violet fin that splits into two ribbons, each with a small comet of light at the end.
+- **Tail:** brindle at the root, then a long veil of blue and violet light. Three loose strands with silk between them trail every turn, flare in a flip and wrap around things to swing.
 
 | Body part | What it does in play |
 | --- | --- |
@@ -24,7 +24,8 @@ A one-of-a-kind pup: a mini pitsky's coat and face on the sleek, big-headed buil
 | Nose | Sniffs out hidden paths |
 
 - **Silhouette:** big head, small quick body, long trailing tail of light. The horn shows where Nim is facing and the tail shows where Nim has been, so the eye never loses them.
-- **Must always read as a dog.** Long muzzle, big nose, folded ears, tongue out when happy. An early sketch looked like a cat, which Dan does not want.
+- **Movement:** never stiff. The spine bends, the head leads and the body follows, and the tail, ears and gills are simulated so they always trail. Legs reach in a gallop, tuck in a flip and sweep back in a swim. One move flows into the next with no stop between.
+- **Must always read as a dog.** Long muzzle, folded ears, proper knees and hocks. An early sketch looked like a cat, which Dan does not want.
 - **Personality:** brave, stubborn, easily delighted. Never speaks. Play-bows, head tilts and zoomies.
 - **Arc:** from holding on to what is left, to letting it go.
 

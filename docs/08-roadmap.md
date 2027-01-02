@@ -30,6 +30,7 @@ Each step ends in something Dan can look at or play, and a decision on whether t
 - **2026-12-28:** Dan asked for an invented dog-lizard hero instead of the first sketch. Replaced on 2027-01-02.
 - **2027-01-02:** The hero is a mini pitsky, white and brown brindle with white-blue eyes, shaped like Ori or an axolotl, with a cooler tail and a unicorn horn.
 - **2027-01-02:** The world is one giant connected map, layered in every direction, with upgradeable movement that uses the scenery, and swimming.
+- **2027-01-02:** Dan rejected the first cartoon pitsky and its stiff animation. The pup must look closer to Ori, and movement must be fluid.
 
 ## Open decisions
 
