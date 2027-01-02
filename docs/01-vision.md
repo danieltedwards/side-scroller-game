@@ -17,15 +17,16 @@ You explore the floor of a vanished ocean: dried kelp forests as tall as cathedr
 1. **You carry the water.** Ori launches off enemies and projectiles. Nim makes a piece of ocean anywhere and swims through it.
 2. **The map has two states.** When the tide returns to a region, the same rooms become swimmable, with new routes, creatures and music.
 3. **The goal is complicated.** People have built lives on the dry seabed. Bringing the sea back could drown them.
-4. **Two heroes, always together.** Nim runs and fights. Pell, the drop of sea, carries the light and the water. That gives us a natural second player later.
+4. **The scenery is the playground.** Slopes, walls, poles, crystal, wind and water are all things to launch from, and every move can be upgraded.
+5. **Two heroes, always together.** Nim runs, swims and fights. Pell, the drop of sea, carries the light and the water. That gives us a natural second player later.
 
 ## Shape
 
 | | Target |
 | --- | --- |
-| Length | 10 to 12 hours for the story, 15 to 16 for everything |
+| Length | About 14 hours for the story, around 20 for everything |
 | Reference | Will of the Wisps is about 12 hours, up to 16 for 100% ([HyperX](https://blog.hyperx.com/article/9684/how-long-to-beat-ori-and-the-will-of-the-wisps)) |
-| Structure | One connected map, 8 regions, 5 major bosses, 5 chases |
+| Structure | One giant connected map, 11 regions stacked from sky to trench, 5 major bosses, 7 chases and escapes |
 | Difficulty | Challenging but quick to retry: checkpoints every minute or two, no lost progress |
 | Tone | Melancholy, warm, funny in the town, awe everywhere else |
 

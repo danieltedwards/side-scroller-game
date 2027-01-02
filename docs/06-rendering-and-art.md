@@ -70,14 +70,14 @@ These are starting targets, to be checked on real hardware in the first slice.
 
 This is the biggest risk in the project.
 
-- **Kits, not paintings.** Each region is about 50 painted pieces, reused, recoloured, scaled and layered. Eight regions come to roughly 400 pieces, against Ori's 7,000.
+- **Kits, not paintings.** Each region is about 50 painted pieces, reused, recoloured, scaled and layered. Eleven regions come to roughly 550 pieces, against Ori's 7,000.
 - **Light maps:** generate a first pass, then paint corrections on the pieces that matter. Ori's team rejected fully scripted maps as looking "plasticky", so the hero pieces need the hand work.
-- **Nim and Pell:** build Nim as a simple 3D model rendered to 2D frames for smooth motion, or as a jointed 2D puppet. Test both. Pell is mostly shader and particles.
+- **Nim and Pell:** build Nim as a simple 3D model for smooth flips and spins from any angle, or as a jointed 2D puppet. Test both. The brindle coat favours 3D, because painted stripes flicker when redrawn frame by frame. The tail is simulated, so it always trails naturally. Pell is mostly shader and particles.
 - **Where images come from:** paint, commission, AI-assisted, licensed, or a mix. Each has a different cost, consistency and rights position. Record the source and licence of every asset in this public repo.
 
 ## Rules for readability
 
-- Nim's scarf is always the brightest red on screen.
+- Nim's glowing tail and horn are always the brightest things near the player, and the white coat never sits on a white background without a darker layer behind it.
 - The play layer always has the strongest contrast.
 - Hazards share one shape language: sharp, white-edged crystal.
 - If a still screenshot is confusing in greyscale, the scene is not done.

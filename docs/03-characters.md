@@ -4,24 +4,28 @@
 
 ### Nim
 
-![Nim, the skerrin](../idea-board/nim.png)
+![Nim](../idea-board/nim.png)
 
-A **skerrin**, a creature invented for this game: part dog, part lizard. Skerrins lived on tidal rocks, at home both in and out of the water. Nim may be the last one.
+A one-of-a-kind pup: a mini pitsky's coat and face on the sleek, big-headed build of an axolotl, with a unicorn horn.
 
-- **From the dog:** a long muzzle and wet nose, floppy ears, a deep chest, and a tail that gives every feeling away.
-- **From the lizard:** smooth speckled scales, gecko toes, slit amber eyes, a soft crest down the back and a long curling tail.
-- **Colours:** deep teal scales, sand-coloured belly, amber ears and crest, and a coral-red scarf cut from a sail.
+- **Coat:** white with brown brindle over the back, ears and eye patches. White blaze, chest and socks.
+- **Eyes:** white-blue, like a husky's. They shine in the dark.
+- **Ears:** folded, pit bull style.
+- **Gills:** three coral-pink fronds on each side of the head.
+- **Horn:** spiralled pearl, glowing at the tip.
+- **Tail:** brindle at the root, then a glowing blue and violet fin that splits into two ribbons, each with a small comet of light at the end.
 
 | Body part | What it does in play |
 | --- | --- |
-| Gecko toes | Cling to walls |
-| Webbed ears | Spread open to help Pell carry Nim in a glide |
-| Leaf-shaped tail fin | Steers and speeds up swimming |
-| Back crest | Flattens when fast, rises near danger, glows faintly near secrets |
+| Horn | Sticks into crystal, bounces off enemies, drills soft ground |
+| Gills | Breathe underwater, fan open to glide |
+| Tail | Swings from poles, steers in water, and glows brighter as Flow builds |
+| Paws | Wall runs and kicks |
 | Nose | Sniffs out hidden paths |
 
-- **Silhouette:** low and long on four legs, with trailing ears and a curling tail. The scarf trails behind and shows speed and direction, so Nim can be read on the busiest screen.
-- **Personality:** curious, stubborn, acts first. Never speaks. Everything is in the ears, crest and tail, with head tilts and the odd play-bow.
+- **Silhouette:** big head, small quick body, long trailing tail of light. The horn shows where Nim is facing and the tail shows where Nim has been, so the eye never loses them.
+- **Must always read as a dog.** Long muzzle, big nose, folded ears, tongue out when happy. An early sketch looked like a cat, which Dan does not want.
+- **Personality:** brave, stubborn, easily delighted. Never speaks. Play-bows, head tilts and zoomies.
 - **Arc:** from holding on to what is left, to letting it go.
 
 ### Pell

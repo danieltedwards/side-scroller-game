@@ -5,7 +5,7 @@ Each step ends in something Dan can look at or play, and a decision on whether t
 | Step | What we make | Done when |
 | --- | --- | --- |
 | **0. Brainstorm** (now) | This repo and the idea board | Dan approves the concept (done) and the breakdown |
-| **1. Grey-box feel** | Nim, Pell and the bubble in plain grey rooms | Moving around is fun with no art at all |
+| **1. Grey-box feel** | Nim with running, wall runs, flips, swinging, swimming and the bubble, in rough rooms that go up and down as well as across | Moving around is fun with no art at all |
 | **2. Look test** | One Kelp Cathedral screen with full light, water and fog | A screenshot makes someone ask what game it is |
 | **3. Vertical slice** | Prologue and the start of the Kelp Cathedral, 10 to 15 minutes, with music, a chase and a cutscene | Someone who has never seen it plays to the end |
 | **4. Publish the slice** | Browser version on GitHub Pages | It runs well on an ordinary laptop |
@@ -19,7 +19,7 @@ Each step ends in something Dan can look at or play, and a decision on whether t
 | Risk | What we do about it |
 | --- | --- |
 | The art is too much work | Region kits, two-state regions, and proving one screen before planning the rest |
-| The scope is too big | The slice is a complete small game. Acts can be shortened without breaking the story |
+| The scope is too big | The map grew from 8 regions to 11, so this matters more now. The slice is a complete small game, and Skyreef and Ember Vents can be cut or added later. Acts can be shortened without breaking the story |
 | It looks worse in the browser | Test the browser version at step 2, before committing to the engine |
 | It feels like an Ori copy | The bubble, the tide and the dry-seabed setting lead every decision |
 | The bubble makes platforming too easy | Limit it by water in the air, and design rooms around one, two and three bubbles |
@@ -27,7 +27,9 @@ Each step ends in something Dan can look at or play, and a decision on whether t
 ## Decided
 
 - **2026-12-28:** Dan chose *Where the Sea Went* as the game to develop.
-- **2026-12-28:** Dan wants the hero to be an invented dog-lizard creature, not an otter or a cat. First design: the skerrin.
+- **2026-12-28:** Dan asked for an invented dog-lizard hero instead of the first sketch. Replaced on 2027-01-02.
+- **2027-01-02:** The hero is a mini pitsky, white and brown brindle with white-blue eyes, shaped like Ori or an axolotl, with a cooler tail and a unicorn horn.
+- **2027-01-02:** The world is one giant connected map, layered in every direction, with upgradeable movement that uses the scenery, and swimming.
 
 ## Open decisions
 
